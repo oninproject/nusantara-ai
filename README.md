@@ -45,7 +45,7 @@ Lihat [CONTRIBUTING.md](CONTRIBUTING.md). Fork repo ini, buat branch, lalu kirim
 
 ## Lisensi
 
-MIT — lihat [LICENSE](LICENSE).
+Proyek ini belum diberi lisensi. Untuk memakai ulang, mengubah, atau menyebarkan isinya, minta izin pemilik proyek dulu. Kredit: **by Onin Project Nusantara**.
 
 ## Tutorial bergambar
 
