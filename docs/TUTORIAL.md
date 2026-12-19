@@ -15,19 +15,19 @@ NusantaraAI adalah aplikasi Android berisi **Kantor 3D** bertema Nusantara. Di d
 | Repo | Siapa yang bisa lihat? | Isinya |
 |---|---|---|
 | `nusantara-ai-asli` | Hanya pemilik | Arsip APK asli dan hasil pemulihannya. Jangan dipublikasikan karena APK asli berisi alamat backend pemilik. |
-| `nusantara-ai` | Publik | Versi open source yang sudah dibersihkan. Bagian berbahaya dihapus/diganti contoh kosong, supaya orang bisa bebas fork dan berkarya dengan backend mereka sendiri. |
+| `nusantara-ai` | Hanya pemilik | Versi lokal yang sudah dibersihkan. Bagian berbahaya dihapus/diganti contoh kosong, supaya aman dipakai lokal dengan backend mereka sendiri. |
 
-Perumpamaannya: repo asli adalah **lemari terkunci** milik pemilik. Repo publik adalah **resep yang dibagikan**, tanpa kunci rumah pemilik.
+Perumpamaannya: repo asli adalah **lemari terkunci** milik pemilik. Repo ini adalah **versi lokal yang dibersihkan**, tanpa kunci rumah pemilik.
 
-## 3. Cara mengambil kode publik
+## 3. Cara mengambil kode
 
-1. Buka repo publik `nusantara-ai` di GitHub.
-2. Klik tombol **Fork** di kanan atas untuk membuat salinan di akunmu.
-3. Di salinanmu, klik **Code**, lalu salin alamat repo.
+1. Buka repo `nusantara-ai` di GitHub dengan akun yang diberi akses pemilik.
+2. Pastikan akunmu memang diberi akses oleh pemilik repo.
+3. Di repo itu, klik **Code**, lalu salin alamat repo.
 4. Di komputer, jalankan:
 
 ```bash
-git clone ALAMAT_REPO_FORK_KAMU
+git clone ALAMAT_REPO
 cd nusantara-ai
 ```
 
@@ -44,7 +44,7 @@ cd nusantara-ai
 
 ## 5. Cara memakai backend sendiri
 
-Versi publik tidak membawa backend pemilik asli. Itu disengaja demi keamanan.
+Versi ini tidak membawa backend pemilik asli. Itu disengaja demi keamanan.
 
 1. Buka `app/src/main/assets/config.example.js`.
 2. Ganti contoh seperti `YOUR_FIREBASE_PROJECT_ID` dengan proyek backend milikmu.
@@ -54,7 +54,7 @@ Versi publik tidak membawa backend pemilik asli. Itu disengaja demi keamanan.
 
 ## 6. Cara berkontribusi
 
-1. Di repo fork milikmu, buat branch baru:
+1. Di salinan lokalmu, buat branch baru:
 
 ```bash
 git checkout -b fitur/nama-fitur
