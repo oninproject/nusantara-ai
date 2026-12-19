@@ -1,6 +1,6 @@
 ![NusantaraAI — gambar asli dari APK](app/src/main/res/drawable-nodpi/nusantara_borobudur_neon.jpg)
 
-# NusantaraAI — Kantor 3D
+# NusantaraAI Android APK
 
 ## Dashboard — Panel & Fitur
 
@@ -41,7 +41,7 @@ Kalau kamu menghubungkan Firebase/Firestore atau layanan upload gambar, kunci at
 
 ## Berkontribusi
 
-Lihat [CONTRIBUTING.md](CONTRIBUTING.md). Fork repo ini, buat branch, lalu kirim pull request.
+Lihat [CONTRIBUTING.md](CONTRIBUTING.md). Minta akses dan izin ke pemilik repo dulu, buat branch, lalu kirim pull request.
 
 ## Lisensi
 
