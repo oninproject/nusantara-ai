@@ -2427,12 +2427,12 @@ function setSlot(n,opts){
 }
 var _slotMinus=document.getElementById('slot-minus');
 if(_slotMinus) _slotMinus.addEventListener('click',function(){
-  if(window.__avLive)return;
+  if(window.__nusLive)return;
   setSlot(slotCount-1,{log:true});
 });
 var _slotPlus=document.getElementById('slot-plus');
 if(_slotPlus) _slotPlus.addEventListener('click',function(){
-  if(window.__avLive)return;
+  if(window.__nusLive)return;
   setSlot(slotCount+1,{log:true});
 });
 
@@ -3787,7 +3787,7 @@ try{
 
 /* API adegan untuk Panel Live: status karakter mengikuti data
    asli, bukan simulasi mockup. */
-window.__avKantor={setSlot:setSlot,setStatus:setStatus,
+window.__nusKantor={setSlot:setSlot,setStatus:setStatus,
   setLiveTask:setLiveTask,chars:chars,staff:staff,
   goSeat:goSeat,startHomeRoute:startHomeRoute};
 animate();
@@ -3871,7 +3871,7 @@ log('Ketuk ruangan (mis. pantry) untuk terbang ke sana, seret untuk memutar 360 
   if(el('log')) el('log').innerHTML='<li><time>--:--:--</time>Memuat…</li>';
   if(el('members')) el('members').innerHTML='<div class="empty">Memuat…</div>';
   if(el('staff-row')) el('staff-row').style.display='none';
-  window.__avLive=true;
+  window.__nusLive=true;
   /* Tombol -/+ hidup sejak awal; batas 1..15 diatur renderAgents
      dan native. Panel contoh tidak ditampilkan menunggu render. */
   /* v1.0.10: tombol -/+ slot asli. Sebelumnya listener
@@ -3885,7 +3885,7 @@ log('Ketuk ruangan (mis. pantry) untuk terbang ke sana, seret untuk memutar 360 
   if(_bpAwal)_bpAwal.addEventListener('click',function(){
     if(window.KantorBridge&&KantorBridge.tambahAgen)
       KantorBridge.tambahAgen();});
-  try{ if(window.__avKantor) __avKantor.setSlot(4,{initial:true}); }catch(e){}
+  try{ if(window.__nusKantor) __nusKantor.setSlot(4,{initial:true}); }catch(e){}
 
   function labelStatus(a){
     if(a.fase==='review')return['Menyerahkan hasil','menunggu'];
@@ -3933,7 +3933,7 @@ log('Ketuk ruangan (mis. pantry) untuk terbang ke sana, seret untuk memutar 360 
       /* Karakter mengikuti status asli lewat API adegan. */
       var id=norm(a.nama);
       try{
-        var K=window.__avKantor;
+        var K=window.__nusKantor;
         if(K){
           if(K.chars[id]){
             K.setLiveTask(id,a.alasan||stt[0]);
@@ -3956,12 +3956,12 @@ log('Ketuk ruangan (mis. pantry) untuk terbang ke sana, seret untuk memutar 360 
     if(el('stat-desks')) el('stat-desks').textContent=String(st.tugasAktif||0);
     if(el('monitor-count')) el('monitor-count').textContent=String(st.kerja||0);
     try{
-      if(window.__avKantor)
-        __avKantor.setSlot(Math.max(4,Math.min(20,agents.length+1)),{initial:true});
+      if(window.__nusKantor)
+        __nusKantor.setSlot(Math.max(4,Math.min(20,agents.length+1)),{initial:true});
       /* Staf generik (agen di luar tim inti) mengikuti status
          agen urutan yang sama: kerja = duduk mengetik di meja,
          siap = kembali ke aktivitas santainya. */
-      var K2=window.__avKantor;
+      var K2=window.__nusKantor;
       if(K2&&K2.staff){
         var generik=agents.filter(function(a){return !K2.chars[norm(a.nama)];});
         K2.staff.forEach(function(p,idx){
