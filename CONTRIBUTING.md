@@ -2,7 +2,7 @@
 
 Terima kasih sudah mau berkarya di sini.
 
-1. Fork repo ini.
+1. Minta akses dan izin ke pemilik repo dulu.
 2. Buat branch baru: `git checkout -b fitur/nama-fitur`.
 3. Buat perubahanmu dan uji di Android Studio.
 4. Commit dengan pesan yang jelas.
